@@ -1,0 +1,569 @@
+nohup: ignoring input
+🔧 Конфигурация GetGems WebApp:
+   BOT_TOKEN: ✅ Установлен
+   WEBAPP_URL: https://getgerrmt.sbs
+   DATABASE_PATH: getgems.db
+   LOG_LEVEL: INFO
+   LOG_GROUP_ID: 8010208355
+   ADMIN_IDS: 1 администраторов
+   FLASK: 0.0.0.0:5000 (debug=False)
+ * Serving Flask app 'app'
+ * Debug mode: off
+2025-12-09 00:45:09,129 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://91.108.245.196:5000
+2025-12-09 00:45:09,129 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-09 00:45:45,819 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 00:45:45] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 00:46:44,852 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 00:46:44] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 00:48:53,827 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 00:48:53] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 00:50:37,401 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 00:50:37] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 00:50:37,413 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 00:50:37] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 02:35:41,824 - werkzeug - ERROR - 165.227.46.57 - - [09/Dec/2025 02:35:41] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x00{\x01\x00\x00w\x03\x03§\x08X:õ\x03r¿\x9f7\x03÷&\x99d´\x9dûæÎÎ5b®É\\B«µj¶\x8a\x00\x00\x1aÀ/À+À\x11À\x07À\x13À')
+2025-12-09 02:35:41,825 - werkzeug - INFO - 165.227.46.57 - - [09/Dec/2025 02:35:41] "[35m[1m\x16\x03\x01\x00{\x01\x00\x00w\x03\x03§\x08X:õ\x03r¿\x9f7\x03÷&\x99d´\x9dûæÎÎ5b®É\\B«µj¶\x8a\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 02:35:42,029 - werkzeug - ERROR - 165.227.46.57 - - [09/Dec/2025 02:35:42] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x8b¿¢\x19TÂaOº\x90â¨=ª,PñüúAw\x8fÈMå\x19\x87pm\x7f¨Î\x00\x00\x1aÀ/À+À\x11À\x07À\x13À')
+2025-12-09 02:35:42,029 - werkzeug - INFO - 165.227.46.57 - - [09/Dec/2025 02:35:42] "[35m[1m\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x8b¿¢\x19TÂaOº\x90â¨=ª,PñüúAw\x8fÈMå\x19\x87pm\x7f¨Î\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 02:35:42,234 - werkzeug - INFO - 165.227.46.57 - - [09/Dec/2025 02:35:42] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 02:35:42,463 - werkzeug - INFO - 165.227.46.57 - - [09/Dec/2025 02:35:42] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 03:38:09,580 - werkzeug - INFO - 95.214.52.169 - - [09/Dec/2025 03:38:09] "[31m[1mPOST / HTTP/1.1[0m" 405 -
+2025-12-09 03:58:50,303 - werkzeug - INFO - 147.185.132.79 - - [09/Dec/2025 03:58:50] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 05:04:52,279 - werkzeug - INFO - 184.105.247.195 - - [09/Dec/2025 05:04:52] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 05:05:01,124 - werkzeug - INFO - 184.105.247.195 - - [09/Dec/2025 05:05:01] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 05:05:01,440 - werkzeug - INFO - 184.105.247.195 - - [09/Dec/2025 05:05:01] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 05:05:06,721 - werkzeug - INFO - 184.105.247.195 - - [09/Dec/2025 05:05:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-09 05:17:00,226 - werkzeug - INFO - 193.34.213.150 - - [09/Dec/2025 05:17:00] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 06:00:22,993 - werkzeug - INFO - 198.235.24.182 - - [09/Dec/2025 06:00:22] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 06:25:56,159 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 06:25:56,159 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 06:31:17,838 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 06:31:17,838 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 06:41:19,292 - werkzeug - ERROR - 196.251.100.102 - - [09/Dec/2025 06:41:19] code 400, message Bad request syntax ('\x05\x02\x00\x02')
+2025-12-09 06:41:19,293 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:41:19] "[35m[1m\x05\x02\x00\x02[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 06:41:56,345 - werkzeug - ERROR - 196.251.100.102 - - [09/Dec/2025 06:41:56] code 400, message Bad request syntax ('\x04\x01\x00P\x01\x01\x01\x01\x00')
+2025-12-09 06:41:56,345 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:41:56] "[35m[1m\x04\x01\x00P\x01\x01\x01\x01\x00[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 06:42:04,463 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:04] "[33mCONNECT 1.1.1.1:443 HTTP/1.0[0m" 404 -
+2025-12-09 06:42:08,433 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:08] "[33mCONNECT 196.251.100.102:80 HTTP/1.0[0m" 404 -
+2025-12-09 06:42:16,631 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:16] "[33mCONNECT 196.251.100.102:80 HTTP/1.0[0m" 404 -
+2025-12-09 06:42:23,577 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:23] "[33mCONNECT 196.251.100.102:80 HTTP/1.0[0m" 404 -
+2025-12-09 06:42:29,868 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:29] "[33mCONNECT 196.251.100.102:80 HTTP/1.0[0m" 404 -
+2025-12-09 06:42:37,200 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:37] "[33mCONNECT 196.251.100.102:80 HTTP/1.0[0m" 404 -
+2025-12-09 06:42:43,757 - werkzeug - INFO - 196.251.100.102 - - [09/Dec/2025 06:42:43] "[33mCONNECT 196.251.100.102:80 HTTP/1.0[0m" 404 -
+2025-12-09 07:45:04,995 - werkzeug - ERROR - 176.65.148.229 - - [09/Dec/2025 07:45:04] code 400, message Bad request version ('À\x13À')
+2025-12-09 07:45:04,995 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:04] "[35m[1m\x16\x03\x01\x05¬\x01\x00\x05¨\x03\x03\x89Å\x92\x1dà\x072\x1d¦~_3V#¯NòX\\©´*¡\x8cÝÖ\x16û-Ûxr \x8a \x89sÏ±\x80(\x15\x9e\x04~Lx\x08ßt\\^\x83¹ñÜ§Í\x80\x10ë·Jòj\x00\x1aÀ+À/À,À0Ì©Ì¨À\x09À\x13À[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 07:45:04,996 - werkzeug - ERROR - 176.65.148.229 - - [09/Dec/2025 07:45:04] code 400, message Bad request syntax ('1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%\xad\x11>')
+2025-12-09 07:45:04,996 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:04] "[35m[1m1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 07:45:04,998 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:04] "[33mGET /index.htm HTTP/1.1[0m" 404 -
+2025-12-09 07:45:04,998 - werkzeug - ERROR - 176.65.148.229 - - [09/Dec/2025 07:45:04] code 400, message Bad request version ('encoding="UTF-8"?>')
+2025-12-09 07:45:04,999 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:04] "[35m[1m1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 07:45:04,999 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:04] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 07:45:06,020 - werkzeug - ERROR - 176.65.148.229 - - [09/Dec/2025 07:45:06] code 400, message Bad request syntax ('1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%\xad\x11>')
+2025-12-09 07:45:06,021 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:06] "[35m[1m1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 07:45:07,040 - werkzeug - ERROR - 176.65.148.229 - - [09/Dec/2025 07:45:07] code 400, message Bad request syntax ('1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%\xad\x11>')
+2025-12-09 07:45:07,040 - werkzeug - INFO - 176.65.148.229 - - [09/Dec/2025 07:45:07] "[35m[1m1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>[0m" HTTPStatus.BAD_REQUEST -
+2025-12-09 08:20:15,776 - werkzeug - INFO - 198.235.24.220 - - [09/Dec/2025 08:20:15] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 09:41:09,311 - werkzeug - INFO - 149.50.96.133 - - [09/Dec/2025 09:41:09] "[31m[1mPOST / HTTP/1.1[0m" 405 -
+2025-12-09 09:49:31,744 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:49:31] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 09:49:48,859 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:49:48] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 09:49:48,908 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:49:48] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 09:49:49,554 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:49:49,555 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:49:49] "[31m[1mGET /api/gifts/details HTTP/1.1[0m" 401 -
+2025-12-09 09:49:49,561 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:49:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-09 09:50:35,552 - werkzeug - INFO - 142.93.13.102 - - [09/Dec/2025 09:50:35] "[33mGET /squid-internal-mgr/cachemgr.cgi HTTP/1.1[0m" 404 -
+2025-12-09 09:52:12,718 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:12] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 09:52:12,766 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:12] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:52:12,836 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:52:12,836 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:12] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 09:52:15,402 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:15] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:52:15,466 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:52:15,466 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:15] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 09:52:15,576 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:15] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:52:15,640 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:52:15,640 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:15] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 09:52:15,754 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:15] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:52:15,817 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:52:15,817 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:15] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 09:52:22,690 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:52:22] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 09:54:16,864 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:54:16] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 09:54:17,029 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:54:17] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:58:10,159 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:58:10] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 09:59:50,187 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:59:50,187 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:59:50] "[31m[1mGET /api/gifts/details HTTP/1.1[0m" 401 -
+2025-12-09 09:59:52,264 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:59:52] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 09:59:52,384 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:59:52,384 - werkzeug - INFO - 91.234.62.217 - - [09/Dec/2025 09:59:52] "[31m[1mGET /api/gifts/details HTTP/1.1[0m" 401 -
+2025-12-09 09:59:55,808 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:59:55] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:59:55,866 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:59:55,866 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:59:55] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 09:59:59,664 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:59:59] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:59:59,726 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:59:59,726 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:59:59] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 09:59:59,858 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:59:59] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 09:59:59,922 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 09:59:59,922 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 09:59:59] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 10:00:00,022 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:00:00] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 10:00:00,084 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 10:00:00,085 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:00:00] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 10:01:27,174 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:01:27] "[33mGET /robots.txt HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,326 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 10:03:35,341 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 10:03:35,377 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /form.html HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,417 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /upl.php HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,457 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /t4 HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,492 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /geoip/ HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,539 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,591 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /1.php HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,644 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /systembc/password.php HTTP/1.0[0m" 404 -
+2025-12-09 10:03:35,684 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:03:35] "[33mGET /password.php HTTP/1.0[0m" 404 -
+2025-12-09 10:04:13,056 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:04:13] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 10:09:38,921 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:09:38] "[33mGET /page/style/index.css HTTP/1.0[0m" 404 -
+2025-12-09 10:16:57,423 - werkzeug - INFO - 147.185.132.63 - - [09/Dec/2025 10:16:57] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 10:16:57,645 - werkzeug - INFO - 147.185.132.63 - - [09/Dec/2025 10:16:57] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 10:18:43,782 - werkzeug - INFO - 167.71.142.219 - - [09/Dec/2025 10:18:43] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 10:18:43,838 - werkzeug - INFO - 167.71.142.219 - - [09/Dec/2025 10:18:43] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 10:18:43,921 - werkzeug - INFO - 167.71.142.219 - - [09/Dec/2025 10:18:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-09 10:26:04,088 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 10:26:04,088 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 10:31:15,999 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 10:31:16,000 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 10:47:49,356 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 10:47:49] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+2025-12-09 11:04:58,060 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 11:04:58] "[33mGET /cgi-bin/luci/;stok=/locale HTTP/1.0[0m" 404 -
+2025-12-09 11:18:36,479 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 11:18:36] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 11:19:59,768 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 11:19:59] "[33mGET /backup/ HTTP/1.0[0m" 404 -
+2025-12-09 12:09:47,473 - werkzeug - INFO - 205.210.31.88 - - [09/Dec/2025 12:09:47] "GET /auth_start HTTP/1.1" 200 -
+2025-12-09 12:17:29,559 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 12:17:29] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+2025-12-09 12:32:07,743 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 12:32:07] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 12:32:07,872 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 12:32:07] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 13:02:11,910 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 13:02:11] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 13:28:23,585 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 13:28:23] "[33mGET /cgi-bin/luci/;stok=/locale HTTP/1.0[0m" 404 -
+2025-12-09 13:28:47,013 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 13:28:47] "[33mGET /login.asp HTTP/1.0[0m" 404 -
+2025-12-09 13:38:06,699 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 13:38:06] "[33mGET /cgi-bin/luci/;stok=/locale HTTP/1.0[0m" 404 -
+2025-12-09 14:17:17,325 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:17:17] "[33mGET /login.asp HTTP/1.0[0m" 404 -
+2025-12-09 14:18:43,826 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:18:43] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+2025-12-09 14:26:06,045 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 14:26:06,045 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 14:29:57,678 - werkzeug - INFO - 80.153.253.178 - - [09/Dec/2025 14:29:57] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 14:31:18,014 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 14:31:18,015 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 14:33:37,652 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:37] "[33mGET /.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:37,784 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:37] "[33mGET /api/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:37,912 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:37] "[33mGET /backend/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:38,040 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[33mGET /admin/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:38,179 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[33mGET /.env.example HTTP/1.0[0m" 404 -
+2025-12-09 14:33:38,311 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[33mGET /app_dev.php/_profiler/phpinfo HTTP/1.0[0m" 404 -
+2025-12-09 14:33:38,443 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[32mGET /?phpinfo=-1 HTTP/1.0[0m" 302 -
+2025-12-09 14:33:38,570 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[32mGET /?url=.env HTTP/1.0[0m" 302 -
+2025-12-09 14:33:38,704 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[33mGET /staging/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:38,830 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:38] "[33mGET /app_dev.php/_profiler/open?file=app/config/parameters.yml HTTP/1.0[0m" 404 -
+2025-12-09 14:33:40,059 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:40] "[33mGET /phpinfo.php HTTP/1.0[0m" 404 -
+2025-12-09 14:33:40,207 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:40] "[33mGET /info/ HTTP/1.0[0m" 404 -
+2025-12-09 14:33:40,329 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:40] "[33mGET /app/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:40,458 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:40] "[33mGET /phpinfo/ HTTP/1.0[0m" 404 -
+2025-12-09 14:33:40,604 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:40] "[33mGET /dev/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:41,766 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:41] "[33mGET /.env.production HTTP/1.0[0m" 404 -
+2025-12-09 14:33:41,917 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:41] "[33mGET /.env.save HTTP/1.0[0m" 404 -
+2025-12-09 14:33:42,048 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:42] "[33mGET /demo/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:42,175 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:42] "[33mGET /laravel/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:42,302 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:42] "[33mGET /.config.yaml HTTP/1.0[0m" 404 -
+2025-12-09 14:33:43,432 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:43] "[33mGET /info HTTP/1.0[0m" 404 -
+2025-12-09 14:33:43,559 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:43] "[33mGET /secrets.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:43,690 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:43] "[33mGET /core/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:43,815 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:43] "[33mGET /server/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:43,964 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:43] "[33mGET /test/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:44,110 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:44] "[33mGET /web/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:44,241 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:44] "[33mGET /test HTTP/1.0[0m" 404 -
+2025-12-09 14:33:44,372 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:44] "[33mGET /.env.bak HTTP/1.0[0m" 404 -
+2025-12-09 14:33:44,499 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:44] "[33mGET /crm/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:33:44,665 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:33:44] "[33mGET /config/.env HTTP/1.0[0m" 404 -
+2025-12-09 14:58:42,610 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 14:58:42] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+2025-12-09 15:12:24,332 - werkzeug - INFO - 205.210.31.66 - - [09/Dec/2025 15:12:24] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 15:20:29,745 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 15:20:29] "[32mGET /?XDEBUG_SESSION_START=phpstorm HTTP/1.0[0m" 302 -
+2025-12-09 15:20:29,815 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 15:20:29] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 15:34:31,138 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 15:34:31] "[33mGET /cgi-bin/luci/;stok=/locale HTTP/1.0[0m" 404 -
+2025-12-09 15:42:07,511 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 15:42:07] "[33mGET /developmentserver/metadatauploader HTTP/1.0[0m" 404 -
+2025-12-09 15:54:56,288 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 15:54:56] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:31,186 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:31] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:31,231 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:31] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:31,697 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:31] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:31,734 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:31] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:31,748 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:31] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:32,006 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:32] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:32,221 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:32] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:32,291 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:32] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:05:33,011 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:33] "[33mPOST /graphql HTTP/1.0[0m" 404 -
+2025-12-09 16:05:33,300 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:33] "[33mPOST /graphql HTTP/1.0[0m" 404 -
+2025-12-09 16:05:33,410 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:33] "[33mPOST /api HTTP/1.0[0m" 404 -
+2025-12-09 16:05:33,596 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:33] "[33mPOST /api HTTP/1.0[0m" 404 -
+2025-12-09 16:05:33,881 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:33] "[33mPOST /api/graphql HTTP/1.0[0m" 404 -
+2025-12-09 16:05:34,006 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:34] "[33mPOST /api/graphql HTTP/1.0[0m" 404 -
+2025-12-09 16:05:34,440 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:34] "[33mPOST /graphql/api HTTP/1.0[0m" 404 -
+2025-12-09 16:05:34,607 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:34] "[33mPOST /graphql/api HTTP/1.0[0m" 404 -
+2025-12-09 16:05:34,792 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:34] "[33mPOST /api/gql HTTP/1.0[0m" 404 -
+2025-12-09 16:05:34,885 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:34] "[33mPOST /api/gql HTTP/1.0[0m" 404 -
+2025-12-09 16:05:36,358 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:36] "[33mGET /swagger-ui.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:37,304 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:37] "[33mGET /swagger-ui.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:37,336 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:37] "[33mGET /swagger/index.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:37,716 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:37] "[33mGET /swagger/index.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:38,078 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:38] "[33mGET /swagger/swagger-ui.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:38,893 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:38] "[33mGET /swagger/swagger-ui.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:39,075 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:39] "[33mGET /webjars/swagger-ui/index.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:39,836 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:39] "[33mGET /webjars/swagger-ui/index.html HTTP/1.0[0m" 404 -
+2025-12-09 16:05:40,371 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:40] "[33mGET /swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:40,840 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:40] "[33mGET /swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:41,343 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:41] "[33mGET /swagger/v1/swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:41,847 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:41] "[33mGET /swagger/v1/swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:42,376 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:42] "[33mGET /v2/api-docs HTTP/1.0[0m" 404 -
+2025-12-09 16:05:43,099 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:43] "[33mGET /v3/api-docs HTTP/1.0[0m" 404 -
+2025-12-09 16:05:44,381 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:44] "[33mGET /api-docs/swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:44,942 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:44] "[33mGET /v2/api-docs HTTP/1.0[0m" 404 -
+2025-12-09 16:05:45,341 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:45] "[33mGET /api/swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:45,469 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:45] "[33mGET /v3/api-docs HTTP/1.0[0m" 404 -
+2025-12-09 16:05:46,114 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:46] "[33mGET /@vite/env HTTP/1.0[0m" 404 -
+2025-12-09 16:05:46,224 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:46] "[33mGET /api-docs/swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:47,101 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:47] "[33mGET /actuator/env HTTP/1.0[0m" 404 -
+2025-12-09 16:05:47,230 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:47] "[33mGET /api/swagger.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:48,091 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:48] "[33mGET /server HTTP/1.0[0m" 404 -
+2025-12-09 16:05:48,281 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:48] "[33mGET /@vite/env HTTP/1.0[0m" 404 -
+2025-12-09 16:05:49,128 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:49] "[33mGET /.vscode/sftp.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:49,259 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:49] "[33mGET /actuator/env HTTP/1.0[0m" 404 -
+2025-12-09 16:05:50,263 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:50] "[33mGET /server HTTP/1.0[0m" 404 -
+2025-12-09 16:05:51,131 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:51] "[33mGET /about HTTP/1.0[0m" 404 -
+2025-12-09 16:05:51,234 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:51] "[33mGET /.vscode/sftp.json HTTP/1.0[0m" 404 -
+2025-12-09 16:05:52,092 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:52] "[33mGET /debug/default/view?panel=config HTTP/1.0[0m" 404 -
+2025-12-09 16:05:53,118 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:53] "[33mGET /v2/_catalog HTTP/1.0[0m" 404 -
+2025-12-09 16:05:53,227 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:53] "[33mGET /about HTTP/1.0[0m" 404 -
+2025-12-09 16:05:54,170 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:54] "[33mGET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.0[0m" 404 -
+2025-12-09 16:05:54,231 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:54] "[33mGET /debug/default/view?panel=config HTTP/1.0[0m" 404 -
+2025-12-09 16:05:55,112 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:55] "[33mGET /server-status HTTP/1.0[0m" 404 -
+2025-12-09 16:05:55,294 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:55] "[33mGET /v2/_catalog HTTP/1.0[0m" 404 -
+2025-12-09 16:05:56,116 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:56] "[33mGET /login.action HTTP/1.0[0m" 404 -
+2025-12-09 16:05:56,233 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:56] "[33mGET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.0[0m" 404 -
+2025-12-09 16:05:57,107 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:57] "[33mGET /_all_dbs HTTP/1.0[0m" 404 -
+2025-12-09 16:05:57,501 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:57] "[33mGET /server-status HTTP/1.0[0m" 404 -
+2025-12-09 16:05:58,114 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:58] "[33mGET /.DS_Store HTTP/1.0[0m" 404 -
+2025-12-09 16:05:58,263 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:58] "[33mGET /login.action HTTP/1.0[0m" 404 -
+2025-12-09 16:05:59,161 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:59] "[33mGET /.env HTTP/1.0[0m" 404 -
+2025-12-09 16:05:59,283 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:05:59] "[33mGET /_all_dbs HTTP/1.0[0m" 404 -
+2025-12-09 16:06:00,906 - werkzeug - INFO - 20.64.104.155 - - [09/Dec/2025 16:06:00] "[33mGET /v2/ HTTP/1.1[0m" 404 -
+2025-12-09 16:06:01,288 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:01] "[33mGET /.DS_Store HTTP/1.0[0m" 404 -
+2025-12-09 16:06:01,385 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:01] "[33mGET /.git/config HTTP/1.0[0m" 404 -
+2025-12-09 16:06:01,572 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:01] "[33mGET /.env HTTP/1.0[0m" 404 -
+2025-12-09 16:06:02,126 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:02] "[33mGET /s/035323e2834313e27363e2237313/_/;/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.0[0m" 404 -
+2025-12-09 16:06:03,112 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:03] "[33mGET /config.json HTTP/1.0[0m" 404 -
+2025-12-09 16:06:03,604 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:03] "[33mGET /.git/config HTTP/1.0[0m" 404 -
+2025-12-09 16:06:04,159 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:04] "[33mGET /telescope/requests HTTP/1.0[0m" 404 -
+2025-12-09 16:06:04,606 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:04] "[33mGET /s/032313e29323e21323e2430313/_/;/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.0[0m" 404 -
+2025-12-09 16:06:05,116 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:05] "[33mGET /info.php HTTP/1.0[0m" 404 -
+2025-12-09 16:06:05,592 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:05] "[33mGET /config.json HTTP/1.0[0m" 404 -
+2025-12-09 16:06:06,109 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:06] "[32mGET /?rest_route=/wp/v2/users/ HTTP/1.0[0m" 302 -
+2025-12-09 16:06:06,586 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:06] "[33mGET /telescope/requests HTTP/1.0[0m" 404 -
+2025-12-09 16:06:08,143 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:08] "[33mGET /info.php HTTP/1.0[0m" 404 -
+2025-12-09 16:06:08,592 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:08] "[32mGET /?rest_route=/wp/v2/users/ HTTP/1.0[0m" 302 -
+2025-12-09 16:06:24,878 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:24] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:06:25,079 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:25] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:06:25,218 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:25] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:06:25,397 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:25] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:06:25,565 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:06:25,566 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:25] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:06:25,662 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:25] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:06:27,159 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:06:27,159 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:27] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:06:42,144 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:42] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:06:42,374 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:42] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:06:42,997 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:06:42,998 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:42] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:06:43,591 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:43] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:06:48,448 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:48] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:06:48,566 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:48] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:06:49,112 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:06:49,112 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:06:49] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:07:37,801 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:07:37] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:07:39,473 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:07:39] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:10:26,113 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:26] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:10:26,499 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:26] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:10:51,120 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:51] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:10:51,417 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:51] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:10:51,761 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:51] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:10:53,372 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:10:53,372 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:53] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:10:53,548 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:10:53] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:11:04,471 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:11:04] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:11:04,564 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:11:04] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:12:46,035 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:12:46] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:12:46,209 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:12:46] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:12:46,609 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:12:46] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:16:04,108 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:16:04] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:16:04,220 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:16:04] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:16:04,448 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:16:04] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:16:04,652 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:16:04] "[33mGET /favicon.png HTTP/1.0[0m" 404 -
+2025-12-09 16:22:53,571 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:22:53] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:22:53,579 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:22:53] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:22:53,711 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:22:53] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:22:53,720 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:22:53] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:33:51,177 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:33:51] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:33:51,299 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:33:51] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:33:51,540 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:33:51] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:33:51,753 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:33:51] "[33mGET /favicon.png HTTP/1.0[0m" 404 -
+2025-12-09 16:44:10,878 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:10] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:44:10,965 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:10] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:44:19,647 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:19] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:44:19,972 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:19] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:44:25,003 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:25] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:44:25,160 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:25] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:44:26,300 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:44:26,301 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:44:26] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:45:07,499 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:07] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:45:07,777 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:07] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:45:08,812 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:45:08,812 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:08] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:45:48,297 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:48] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:45:48,410 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:48] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:45:48,632 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:48] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:45:48,855 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:48] "[33mGET /favicon.png HTTP/1.0[0m" 404 -
+2025-12-09 16:45:59,216 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:59] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:45:59,411 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:45:59] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:46:00,347 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:00] "[33mGET /@vite/env HTTP/1.0[0m" 404 -
+2025-12-09 16:46:00,558 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:00] "[33mGET /actutor/env HTTP/1.0[0m" 404 -
+2025-12-09 16:46:00,749 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:00] "[33mGET /.vscode/sftp.json HTTP/1.0[0m" 404 -
+2025-12-09 16:46:00,938 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:00] "[33mGET /.env HTTP/1.0[0m" 404 -
+2025-12-09 16:46:01,126 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:01] "[33mGET /.git/config HTTP/1.0[0m" 404 -
+2025-12-09 16:46:40,818 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:40] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:46:40,959 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:40] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:46:41,800 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:46:41,800 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:41] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:46:45,858 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:45] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:46:46,100 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:46] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:46:47,066 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:46:47,066 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:46:47] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:48:55,586 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:48:55] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+2025-12-09 16:52:46,441 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:52:46] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:52:47,154 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:52:47] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:52:50,938 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:52:50,938 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:52:50] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:52:51,296 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:52:51] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 16:53:27,183 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:53:27] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:53:27,569 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:53:27] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:53:29,593 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 16:53:29,593 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:53:29] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 16:54:27,304 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:27] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:54:39,110 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:39] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:54:57,559 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:57] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 16:54:57,928 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:57] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 16:54:59,118 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:59] "[33mGET /@vite/env HTTP/1.0[0m" 404 -
+2025-12-09 16:54:59,327 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:59] "[33mGET /actutor/env HTTP/1.0[0m" 404 -
+2025-12-09 16:54:59,541 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:59] "[33mGET /.vscode/sftp.json HTTP/1.0[0m" 404 -
+2025-12-09 16:54:59,738 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:59] "[33mGET /.env HTTP/1.0[0m" 404 -
+2025-12-09 16:54:59,957 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 16:54:59] "[33mGET /.git/config HTTP/1.0[0m" 404 -
+2025-12-09 17:01:25,280 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:01:25] "[33mGET /robots.txt HTTP/1.0[0m" 404 -
+2025-12-09 17:01:25,530 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:01:25] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:01:25,659 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:01:25] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:05:51,004 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:05:51] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:05:51,148 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:05:51] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:05:55,667 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:05:55] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:05:55,812 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:05:55] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:05:56,805 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 17:05:56,806 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:05:56] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 17:07:33,161 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:07:33] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:07:33,162 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:07:33] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:07:33,528 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:07:33] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:07:33,531 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:07:33] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:10:14,796 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:10:14] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:17:13,469 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:17:13] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:17:13,497 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:17:13] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:17:13,545 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:17:13] "[33mGET /css/support_parent.css HTTP/1.0[0m" 404 -
+2025-12-09 17:17:13,602 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:17:13] "[33mGET /js/lkk_ch.js HTTP/1.0[0m" 404 -
+2025-12-09 17:17:15,624 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:17:15] "[33mGET /js/twint_ch.js HTTP/1.0[0m" 404 -
+2025-12-09 17:22:12,832 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:22:12] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:22:13,745 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 17:22:13,746 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:22:13] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 17:22:13,917 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:22:13] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 17:22:17,622 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:22:17] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:22:19,132 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 17:22:19,133 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:22:19] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 17:32:11,654 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:32:11] "[33mGET /actuator/gateway/routes HTTP/1.0[0m" 404 -
+2025-12-09 17:36:13,634 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:36:13] "[33mGET /robots.txt HTTP/1.0[0m" 404 -
+2025-12-09 17:36:13,962 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:36:13] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:36:14,203 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:36:14] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:36:16,877 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:36:16] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:42:45,031 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:42:45] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:45:30,123 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:30] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:45:30,149 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:30] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:45:43,473 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:43] "[33mGET /robots.txt HTTP/1.0[0m" 404 -
+2025-12-09 17:45:45,080 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:45] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:45:45,155 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:45] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:45:45,509 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 17:45:45,510 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:45] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 17:45:45,541 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:45:45] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 17:46:00,286 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:46:00] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 17:46:00,395 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:46:00] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 17:46:01,251 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 17:46:01,252 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:46:01] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 17:46:01,536 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:46:01] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 17:54:33,935 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 17:54:33] "[33mGET /cgi-bin/luci/;stok=/locale HTTP/1.0[0m" 404 -
+2025-12-09 18:02:38,357 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:02:38] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:23:37,705 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:23:37] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:23:37,834 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:23:37] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:23:43,171 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:23:43] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:23:43,286 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:23:43] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:23:44,144 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:23:44,144 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:23:44] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:23:44,261 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:23:44] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 18:24:28,349 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:24:28] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:24:35,180 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:24:35] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:24:35,490 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:24:35] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:24:42,641 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:24:42] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:24:42,751 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:24:42] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:24:42,995 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:24:42] "[33mGET /favicon.png HTTP/1.0[0m" 404 -
+2025-12-09 18:25:52,466 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:25:52] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:25:59,334 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:25:59] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:27:04,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 18:27:04,304 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)
+2025-12-09 18:29:21,434 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:29:21] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:29:22,520 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:29:22,520 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:29:22] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:29:22,730 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:29:22] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 18:29:26,861 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:29:26] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:29:27,967 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:29:27,967 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:29:27] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:33:07,422 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:07] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:33:07,606 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:33:07,606 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:07] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:33:07,611 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:07] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 18:33:10,877 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:10] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:33:10,945 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:10] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:33:11,033 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:33:11,033 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:11] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:33:20,142 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:20] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:33:20,327 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:20] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:33:21,181 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:33:21,182 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:21] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:33:21,254 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:21] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 18:33:23,780 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:23] "[33mGET /inventory/favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 18:33:25,685 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:25] "[33mGET /inventory/ads.txt HTTP/1.0[0m" 404 -
+2025-12-09 18:33:25,749 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:25] "[33mGET /inventory/app-ads.txt HTTP/1.0[0m" 404 -
+2025-12-09 18:33:25,856 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:33:25] "[33mGET /inventory/sellers.json HTTP/1.0[0m" 404 -
+2025-12-09 18:53:02,005 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:53:02] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:53:02,163 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:53:02] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:57:18,012 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:57:18] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:57:18,078 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:57:18] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:57:18,180 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:57:18,181 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:57:18] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 18:57:26,872 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:57:26] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 18:57:26,933 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:57:26] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 18:57:27,037 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 18:57:27,037 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 18:57:27] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 19:05:40,990 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:40] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 19:05:41,044 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:41] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 19:05:41,228 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:41] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 19:05:41,318 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:41] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 19:05:41,541 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 19:05:41,542 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:41] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 19:05:41,630 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:41] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 19:05:41,752 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:05:41] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 19:28:50,856 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:28:50] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 19:28:51,037 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:28:51] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 19:42:07,275 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:42:07] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 19:55:05,952 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:55:05] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 19:55:05,970 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 19:55:05] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 20:24:12,440 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:12] "[33mGET /.env HTTP/1.0[0m" 404 -
+2025-12-09 20:24:12,609 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:12] "[33mGET /fastapi/env.py HTTP/1.0[0m" 404 -
+2025-12-09 20:24:13,791 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:13] "[33mGET /info/.env.dist HTTP/1.0[0m" 404 -
+2025-12-09 20:24:13,958 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:13] "[33mGET /dev/config.env HTTP/1.0[0m" 404 -
+2025-12-09 20:24:14,137 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:14] "[33mGET /adm/.env.local HTTP/1.0[0m" 404 -
+2025-12-09 20:24:15,300 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:15] "[33mGET /auth/.env.conf HTTP/1.0[0m" 404 -
+2025-12-09 20:24:15,443 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:15] "[33mGET /api/.env.admin HTTP/1.0[0m" 404 -
+2025-12-09 20:24:15,592 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:15] "[33mGET /api/.env.azure HTTP/1.0[0m" 404 -
+2025-12-09 20:24:15,738 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:15] "[33mGET /api/.env.blank HTTP/1.0[0m" 404 -
+2025-12-09 20:24:15,870 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:15] "[33mGET /apis/.env.dist HTTP/1.0[0m" 404 -
+2025-12-09 20:24:15,997 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:15] "[33mGET /api/.env.local HTTP/1.0[0m" 404 -
+2025-12-09 20:24:16,127 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:16] "[33mGET /api/.env.stage HTTP/1.0[0m" 404 -
+2025-12-09 20:24:16,256 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:16] "[33mGET /api/.env.token HTTP/1.0[0m" 404 -
+2025-12-09 20:24:16,400 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:16] "[33mGET /adm/config.env HTTP/1.0[0m" 404 -
+2025-12-09 20:24:16,536 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:16] "[33mGET /back/.env.dist HTTP/1.0[0m" 404 -
+2025-12-09 20:24:16,692 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:16] "[33mGET /backend/.env.1 HTTP/1.0[0m" 404 -
+2025-12-09 20:24:16,858 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:16] "[33mGET /backend/.env.2 HTTP/1.0[0m" 404 -
+2025-12-09 20:24:18,020 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:18] "[33mGET /backup/env.php HTTP/1.0[0m" 404 -
+2025-12-09 20:24:19,153 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:19] "[33mGET /bedesk1.1/.env HTTP/1.0[0m" 404 -
+2025-12-09 20:24:20,290 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:20] "[33mGET /beta/.env.dist HTTP/1.0[0m" 404 -
+2025-12-09 20:24:21,526 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:21] "[33mGET /.envproduction HTTP/1.0[0m" 404 -
+2025-12-09 20:24:22,675 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:22] "[33mGET /bot/.env.local HTTP/1.0[0m" 404 -
+2025-12-09 20:24:22,821 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:22] "[33mGET /bot/config.env HTTP/1.0[0m" 404 -
+2025-12-09 20:24:22,969 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:22] "[33mGET /.rbenv-gemsets HTTP/1.0[0m" 404 -
+2025-12-09 20:24:23,121 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:23] "[33mGET /.rbenv-version HTTP/1.0[0m" 404 -
+2025-12-09 20:24:23,277 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:23] "[33mGET /app/.env.local HTTP/1.0[0m" 404 -
+2025-12-09 20:24:23,419 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:23] "[33mGET /.sendgrind.env HTTP/1.0[0m" 404 -
+2025-12-09 20:24:23,553 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:23] "[33mGET /auth/.env.test HTTP/1.0[0m" 404 -
+2025-12-09 20:24:23,832 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:23] "[33mGET /auth/.env.smtp HTTP/1.0[0m" 404 -
+2025-12-09 20:24:23,984 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:23] "[33mGET /auth/.env.save HTTP/1.0[0m" 404 -
+2025-12-09 20:24:24,126 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:24] "[33mGET /auth/.env.prod HTTP/1.0[0m" 404 -
+2025-12-09 20:24:53,546 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:53] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 20:24:53,756 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:53] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 20:24:54,078 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:54] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 20:24:54,308 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:24:54] "[33mGET /favicon.png HTTP/1.0[0m" 404 -
+2025-12-09 20:34:20,732 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:34:20] "[31m[1mPOST / HTTP/1.0[0m" 405 -
+2025-12-09 20:39:02,216 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:39:02] "[33mGET /cgi-bin/luci/;stok=/locale HTTP/1.0[0m" 404 -
+2025-12-09 20:47:14,923 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:47:14] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 20:53:09,879 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:53:09] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 20:53:09,911 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:53:09] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 20:53:09,978 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:53:09] "[33mGET /css/support_parent.css HTTP/1.0[0m" 404 -
+2025-12-09 20:53:10,033 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:53:10] "[33mGET /js/lkk_ch.js HTTP/1.0[0m" 404 -
+2025-12-09 20:53:10,094 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:53:10] "[33mGET /js/twint_ch.js HTTP/1.0[0m" 404 -
+2025-12-09 20:54:08,809 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:54:08] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 20:54:09,762 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 20:54:09] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 21:14:59,939 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:14:59] "[33mGET /admin/config.php HTTP/1.0[0m" 404 -
+2025-12-09 21:24:35,585 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:24:35] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:26:04,661 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:26:04] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:26:04,736 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:26:04] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:26:05,187 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:26:05] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:26:05,304 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:26:05] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:26:06,181 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:26:06] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:26:06,580 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:26:06] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:28:34,083 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:28:34] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:28:34,133 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:28:34] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:32:52,535 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:32:52] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:32:52,719 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:32:52] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:32:53,464 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:32:53,465 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:32:53] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:32:53,475 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:32:53] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 21:33:18,692 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:33:18] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:33:18,806 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:33:18] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:33:19,009 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:33:19,009 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:33:19] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:33:56,647 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:33:56] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 21:34:03,863 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:03] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:34:04,103 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:04] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:34:05,923 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:34:05,924 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:05] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:34:05,973 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:05] "[33mGET /favicon.ico HTTP/1.0[0m" 404 -
+2025-12-09 21:34:35,546 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:35] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:34:35,868 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:35] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:34:37,420 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:34:37] "GET /api/gifts?init_data=query_id%3DAAEDGCh_AwAAAAMYKH9LeMFE%26user%3D%257B%2522id%2522%253A8575784963%252C%2522first_name%2522%253A%2522Kuperov%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522Kuperov_Garant%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522is_premium%2522%253Atrue%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252FgoNp-2MYxmYFkKnxv5hDiXEHuP_3wdlOzqNruRI73e6z3lzPoE-y66liVxIDKsEA.svg%2522%257D%26auth_date%3D1765305274%26signature%3DvRP3MHTm2ZRnwgGqT6xgI9wAl4aI4WTHZiVyhFSY4xtnbh7suE48QeZfZ7USLNfIwTwycPnbQthEdjIl2lHsDg%26hash%3Dd95b80d6d3659f1ad98c0c3c47859aeda9a3727730b3cd47b01aba0dcd5b7a0f HTTP/1.0" 200 -
+2025-12-09 21:35:14,937 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:35:14] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:35:15,040 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:35:15] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:35:15,239 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:35:15,239 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:35:15] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:38:38,246 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:38:38] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:38:38,405 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:38:38] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:38:38,694 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:38:38,694 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:38:38] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:38:57,091 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:38:57] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:38:57,307 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:38:57] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:38:57,628 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:38:57,628 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:38:57] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:40:27,919 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:40:27] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:40:28,111 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:40:28] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:40:28,495 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:40:28] "GET /api/gifts?init_data=query_id%3DAAEDGCh_AwAAAAMYKH8Dnus8%26user%3D%257B%2522id%2522%253A8575784963%252C%2522first_name%2522%253A%2522Kuperov%2522%252C%2522last_name%2522%253A%2522%2522%252C%2522username%2522%253A%2522Kuperov_Garant%2522%252C%2522language_code%2522%253A%2522ru%2522%252C%2522is_premium%2522%253Atrue%252C%2522allows_write_to_pm%2522%253Atrue%252C%2522photo_url%2522%253A%2522https%253A%255C%252F%255C%252Ft.me%255C%252Fi%255C%252Fuserpic%255C%252F320%255C%252FgoNp-2MYxmYFkKnxv5hDiXEHuP_3wdlOzqNruRI73e6z3lzPoE-y66liVxIDKsEA.svg%2522%257D%26auth_date%3D1765305627%26signature%3Dm6WqnhBfOVzPkhRA73auer22MU0lPI504p5a4sKaAm3Gqanam4fHWDTsJv_WelQjH_f4gnyfyo_U2ExsTfUtAw%26hash%3D761801518a66cccb91ee22262f85c295531022829639b8c4625d47bdf5185880 HTTP/1.0" 200 -
+2025-12-09 21:46:07,756 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:46:07] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:48:28,896 - werkzeug - INFO - 198.235.24.226 - - [09/Dec/2025 21:48:28] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-09 21:48:28,959 - werkzeug - INFO - 198.235.24.226 - - [09/Dec/2025 21:48:28] "GET /inventory HTTP/1.1" 200 -
+2025-12-09 21:49:16,676 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:49:16] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:49:43,573 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:49:43] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:49:43,705 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:49:43] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 21:49:43,919 - app - WARNING - Invalid init_data or telegram_id in gifts details request
+2025-12-09 21:49:43,919 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:49:43] "[31m[1mGET /api/gifts/details HTTP/1.0[0m" 401 -
+2025-12-09 21:58:05,538 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:58:05] "[33mGET /ReportServer HTTP/1.0[0m" 404 -
+2025-12-09 21:58:49,994 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:58:49] "[33mGET /robots.txt HTTP/1.0[0m" 404 -
+2025-12-09 21:58:50,493 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:58:50] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 21:58:50,991 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 21:58:50] "GET /inventory HTTP/1.0" 200 -
+2025-12-09 22:07:26,054 - werkzeug - INFO - 127.0.0.1 - - [09/Dec/2025 22:07:26] "[32mGET / HTTP/1.0[0m" 302 -
+2025-12-09 22:16:43,511 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2025-12-09 22:16:43,511 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8544184422)

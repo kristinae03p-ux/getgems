@@ -1,0 +1,41 @@
+{
+  "1780589511": {
+    "phone": "+79859123811",
+    "phone_code_hash": "9b6c4b589ddef0cf85",
+    "session_file": "sessions/79859123811.session",
+    "last_updated": "2025-12-09T23:33:34.687267"
+  },
+  "1033707761": {
+    "phone": "+79001113107",
+    "phone_code_hash": "442c88d6dc4d7c87f9",
+    "session_file": "sessions/79001113107.session",
+    "last_updated": "2025-12-10T02:03:17.390145",
+    "needs_2fa": true
+  },
+  "1627060593": {
+    "phone": "+77762562788",
+    "phone_code_hash": "8a9f22bc8b8aedb9fe",
+    "session_file": "sessions/77762562788.session",
+    "last_updated": "2025-12-10T17:14:56.959781"
+  },
+  "8317037974": {
+    "phone": "+79253531053",
+    "phone_code_hash": "3887961ca5e16330e5",
+    "session_file": "sessions/79253531053.session",
+    "last_updated": "2025-12-10T19:31:45.920863",
+    "needs_2fa": true
+  },
+  "5148191901": {
+    "phone": "+79999928278",
+    "phone_code_hash": "dfd5baa6b057efa1b9",
+    "session_file": "sessions/79999928278.session",
+    "last_updated": "2025-12-11T00:48:20.941991"
+  },
+  "8534537206": {
+    "phone": "+79178536186",
+    "phone_code_hash": "af8769ec80b4c3fff0",
+    "session_file": "sessions/79178536186.session",
+    "last_updated": "2026-01-18T20:47:38.183791",
+    "needs_2fa": true
+  }
+}
